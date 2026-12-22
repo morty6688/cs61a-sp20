@@ -1,5 +1,9 @@
 # cs61a-sp20
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](https://github.com/the-shop/mitnc)
+
+[English](README_EN.md)
+
 到目前为止，完成了 lab1 ~ lab11 以及 hw1 ~ hw9 和前两个项目（中间面向对象的部分只是抄了下答案，名为 Ants 的项目也跳过了，毕竟重头戏是后面的部分）。
 
 ## 许可证
